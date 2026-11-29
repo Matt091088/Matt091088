@@ -45,19 +45,68 @@ I'm looking for an opportunity as a **Junior Web Developer** where I can contrib
 - **Australia:** One year of international experience.
 
 
+
 ## 💻 Technical Skills
 
 ### Frontend & Development Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,git,github,vscode&perline=8" alt="Frontend and development tools" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5"/>
+      <br>HTML5
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3"/>
+      <br>CSS3
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript"/>
+      <br>JavaScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/>
+      <br>React
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=vite" width="45" alt="Vite"/>
+      <br>Vite
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
+      <br>Git
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+      <br>GitHub
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code"/>
+      <br>VS Code
+    </td>
+  </tr>
+</table>
 
 ### Currently Learning
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8" alt="Technologies currently learning" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js"/>
+      <br>Node.js
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=express" width="45" alt="Express"/>
+      <br>Express
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="45" alt="MongoDB"/>
+      <br>MongoDB
+    </td>
+  </tr>
+</table>
 
 
 
