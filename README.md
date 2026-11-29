@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="images/github-banner.png" width="100%" alt="Fernando Tau - Web Developer">
+</p>
 
 # Hi, I'm Matt! 👋
 
