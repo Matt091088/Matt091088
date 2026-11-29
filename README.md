@@ -44,25 +44,21 @@ I'm looking for an opportunity as a **Junior Web Developer** where I can contrib
 - **United States:** Two years of service in an English-speaking environment.
 - **Australia:** One year of international experience.
 
+
 ## 💻 Technical Skills
 
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- React
-- Vite
+### Frontend & Development Tools
 
-### Tools
-- Git
-- GitHub
-- VS Code
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,git,github,vscode&perline=8" alt="Frontend and development tools" />
+</p>
 
 ### Currently Learning
-- Node.js
-- Express
-- Backend Development
-- MongoDB
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8" alt="Technologies currently learning" />
+</p>
+
 
 
 ## 🚀 Featured Projects
